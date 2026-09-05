@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "OTRS Passagem de Turno",
+  "version": "1.0",
+
+  "description": "Gera automaticamente a passagem de turno a partir da fila do OTRS.",
+
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "<all_urls>"
+  ],
+
+  "action": {
+    "default_title": "Passagem de Turno"
+  },
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://itsm.embratel.com.br/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "style.css"
+      ]
+    }
+  ]
+}
